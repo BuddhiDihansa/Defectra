@@ -1,0 +1,43 @@
+{
+  "dataset": "MVTec AD",
+  "category": "bottle",
+  "license": "CC BY-NC-SA 4.0 (non-commercial research only)",
+  "status": "PASS",
+  "counts": {
+    "train/good": 209,
+    "test/broken_large": 20,
+    "test/broken_small": 22,
+    "test/contamination": 21,
+    "test/good": 20
+  },
+  "totals": {
+    "all_images": 292,
+    "train_normal": 209,
+    "test_total": 83,
+    "test_normal": 20,
+    "test_defective": 63,
+    "defective_ratio_in_test": 0.759
+  },
+  "image_sizes": {
+    "900x900": 292
+  },
+  "image_modes": {
+    "RGB": 292
+  },
+  "mask_unique_values": [
+    0,
+    255
+  ],
+  "defect_area_ratio_stats": {
+    "min": 0.00576,
+    "median": 0.05718,
+    "max": 0.27419
+  },
+  "checks": {
+    "corrupt_files": [],
+    "missing_masks": [],
+    "mask_size_mismatches": [],
+    "train_test_exact_duplicates": [],
+    "within_train_exact_duplicates": []
+  }
+}
