@@ -25,6 +25,23 @@ Defectra is a portfolio-grade AI engineering platform that uses computer vision 
 
 ---
 
+## Project Status
+
+> 🚀 **Phase 02 – Dataset Engineering Complete** (Next: Phase 03 – Autoencoder Baseline)
+
+| Phase | Description | Status |
+|-------|-------------|--------|
+| 01 | Project Foundation | ✅ Complete |
+| 02 | Dataset Engineering | ✅ Complete |
+| 03 | Autoencoder Baseline | 🔄 Next |
+| 04 | PatchCore Main Model | ⏳ Pending |
+| 05 | DINOv2 Experiments | ⏳ Pending |
+| 06 | Backend Development | ⏳ Pending |
+| 07 | Frontend Development | ⏳ Pending |
+| 08 | MLOps Integration | ⏳ Pending |
+| 09 | Cloud Deployment | ⏳ Pending |
+| 10 | Testing & Documentation | ⏳ Pending |
+
 ## Tech Stack
 
 | Layer | Technology |

@@ -1,0 +1,22 @@
+{
+  "dataset": "mvtec_ad",
+  "category": "bottle",
+  "seed": 42,
+  "val_ratio": 0.15,
+  "protocol": "Normal-only train/val split from official train/good; official test split kept untouched for final evaluation.",
+  "totals": {
+    "train": 178,
+    "val": 31,
+    "test": 83,
+    "all": 292
+  },
+  "breakdown": {
+    "test/broken_large": 20,
+    "test/broken_small": 22,
+    "test/contamination": 21,
+    "test/good": 20,
+    "train/good": 178,
+    "val/good": 31
+  },
+  "leakage_check": "PASS (disjoint train/val/test sets verified)"
+}
