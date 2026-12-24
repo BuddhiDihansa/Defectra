@@ -1,0 +1,19 @@
+# Defectra - MVTec AD Bottle Dataset Configuration
+dataset:
+  name: mvtec_ad
+  category: bottle
+  license: "CC BY-NC-SA 4.0 (non-commercial research only)"
+  raw_dir: "ml/data/raw/bottle"
+  processed_dir: "ml/data/processed/bottle"
+  manifest_path: "ml/data/processed/bottle/split_manifest.csv"
+  summary_path: "docs/dataset/bottle_split_summary.json"
+
+split:
+  seed: 42
+  val_ratio: 0.15  # 15% of train/good held out for validation (normal-only)
+
+preprocessing:
+  image_size: 256  # Autoencoder & PatchCore default
+  dinov2_image_size: 224  # ViT patch14-friendly default (16x16 patches)
+  normalize_mean: [0.485, 0.456, 0.406]  # ImageNet stats
+  normalize_std: [0.229, 0.224, 0.225]
